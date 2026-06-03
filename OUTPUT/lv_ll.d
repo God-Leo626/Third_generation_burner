@@ -1,0 +1,11 @@
+..\output\lv_ll.o: ..\LVGL\src\misc\lv_ll.c
+..\output\lv_ll.o: ..\LVGL\src\misc\lv_ll.h
+..\output\lv_ll.o: C:\APP\Keil4\ARM\ARMCC\bin\..\include\stdint.h
+..\output\lv_ll.o: C:\APP\Keil4\ARM\ARMCC\bin\..\include\stddef.h
+..\output\lv_ll.o: C:\APP\Keil4\ARM\ARMCC\bin\..\include\stdbool.h
+..\output\lv_ll.o: ..\LVGL\src\misc\lv_mem.h
+..\output\lv_ll.o: ..\LVGL\src\misc\../lv_conf_internal.h
+..\output\lv_ll.o: ..\LVGL\src\misc\../lv_conf_kconfig.h
+..\output\lv_ll.o: ..\LVGL\src\misc\../../lv_conf.h
+..\output\lv_ll.o: C:\APP\Keil4\ARM\ARMCC\bin\..\include\string.h
+..\output\lv_ll.o: ..\LVGL\src\misc\lv_types.h

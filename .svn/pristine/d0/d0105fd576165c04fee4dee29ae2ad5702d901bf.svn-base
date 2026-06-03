@@ -1,0 +1,55 @@
+
+
+"fileheader.cursorMode": {
+    "description": "",
+    "param ": "",
+    "return": ""
+},
+"fileheader.customMade": {
+    "Description":"" ,//文件内容描述
+    "Author":"Renmr",//编辑人
+    "Date": "Do not edit",//时间
+    "FilePath": "", // 设置后，默认生成文件相对于项目的路径
+    // "LastEditTime": "Do not edit",
+    // "LastEditors": "Su Yunzheng",
+},
+"fileheader.configObj": {
+    "createFileTime": true, //设置为true则为文件新建时候作为date，否则注释生成时间为date
+    "autoAdd": true, //自动生成注释
+    "annotationStr": {
+        "head": "/*",
+        "middle": " * @",
+        "end": " */",
+        "use": true //设置自定义注释可用
+    },
+},
+
+{
+    "files.associations": {
+        "usis_mach_itfa.h": "c",
+        "stm32f4xx_gpio.h": "c",
+        "gpio.h": "c",
+        "tool_config.h": "c",
+        "stm32f4xx.h": "c",
+        "usart.h": "c",
+        "spi.h": "c",
+        "w25_flash.h": "c",
+        "sys_data.h": "c",
+<<<<<<< HEAD
+        "iic.h": "c",
+        "stdint.h": "c",
+        "freertos.h": "c",
+        "lv_label.h": "c",
+        "lv_font_fmt_txt.h": "c",
+        "events_init.h": "c",
+        "lvgl.h": "c",
+        "guider_fonts.h": "c",
+        "string.h": "c"
+    },
+    "C_Cpp.errorSquiggles": "disabled"
+}
+=======
+        "iic.h": "c"
+    }
+}
+>>>>>>> parent of 0e5f863 (2024_5_10 LVGL 移植)

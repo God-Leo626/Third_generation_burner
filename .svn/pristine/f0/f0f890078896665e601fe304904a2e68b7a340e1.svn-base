@@ -1,0 +1,6 @@
+--feedback "..\OUTPUT\third_generation_burner.fed" -c --cpu Cortex-M4.fp -g -O0 --apcs=interwork -I..\DRV\inc -I..\..\1.third_generation_burner -I..\CMSIS -I..\PERIPH\GPIO -I..\USER\Machine_interface -I..\USER\main
+-I C:\APP\keil\ARM\RV31\INC
+-I C:\APP\keil\ARM\CMSIS\Include
+-I C:\APP\keil\ARM\Inc\ST\STM32F4xx
+-DUSE_STDPERIPH_DRIVER -DSTM32F40XX -DSTM32F40XX
+-o ..\output\stm32f4xx_crc.o --omf_browse ..\output\stm32f4xx_crc.crf --depend ..\output\stm32f4xx_crc.d "..\DRV\src\stm32f4xx_crc.c"

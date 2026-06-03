@@ -1,0 +1,11 @@
+..\output\burn.o: ..\USER\TASK\BURN\burn.c
+..\output\burn.o: ..\USER\TASK\BURN\burn.h
+..\output\burn.o: ..\FreeRTOS\include\FreeRTOS.h
+..\output\burn.o: C:\APP\keil\ARM\ARMCC\bin\..\include\stddef.h
+..\output\burn.o: C:\APP\keil\ARM\ARMCC\bin\..\include\stdint.h
+..\output\burn.o: ..\FreeRTOS\include\FreeRTOSConfig.h
+..\output\burn.o: ..\FreeRTOS\include\projdefs.h
+..\output\burn.o: ..\FreeRTOS\include\portable.h
+..\output\burn.o: ..\FreeRTOS\include\deprecated_definitions.h
+..\output\burn.o: ..\FreeRTOS\port\portmacro.h
+..\output\burn.o: ..\FreeRTOS\include\mpu_wrappers.h

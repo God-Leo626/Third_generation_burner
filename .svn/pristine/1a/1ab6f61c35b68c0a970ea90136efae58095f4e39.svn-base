@@ -1,0 +1,43 @@
+
+#include "burn_module.h"
+#include "sys_data.h"
+
+void vBurnModuleBurnHandle(void)
+{
+    uint8_t need_burn_sign = 0, i = 0;
+
+    for(i = 0 ; i < NEED_BURN_SIGN_END ; i++)
+    {
+        if(burn_tool_self_save_info.burn_info_sign & ((uint16_t)1 << i))
+        {
+            need_burn_sign = i+1;
+            switch (need_burn_sign)
+            {
+                case NEED_BURN_FIR_SIGN: 
+                {
+                    switch(burn_tool_self_save_info.burn_support_chip)
+                    {
+                        case NOW_BURN_CHIP_BL602:  
+                        { 
+                            xBurnBl602FirHandle(); 
+                        } break;
+                    }
+                }break;              
+
+                case NEED_BURN_LICENSE_SIGN:  
+                {
+                    xBurnLicenseHandle();   
+                }break;	
+
+
+                case NEED_BURN_P2P_SIGN:   
+                break;	
+                case NEED_BURN_ROLLING_CODE_SIGN:  
+                break;		
+                default:break;
+            }
+        }
+    }
+
+
+}

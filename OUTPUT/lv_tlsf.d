@@ -1,0 +1,13 @@
+..\output\lv_tlsf.o: ..\LVGL\src\misc\lv_tlsf.c
+..\output\lv_tlsf.o: ..\LVGL\src\misc\../lv_conf_internal.h
+..\output\lv_tlsf.o: C:\APP\Keil4\ARM\ARMCC\bin\..\include\stdint.h
+..\output\lv_tlsf.o: ..\LVGL\src\misc\../lv_conf_kconfig.h
+..\output\lv_tlsf.o: ..\LVGL\src\misc\../../lv_conf.h
+..\output\lv_tlsf.o: C:\APP\Keil4\ARM\ARMCC\bin\..\include\limits.h
+..\output\lv_tlsf.o: ..\LVGL\src\misc\lv_tlsf.h
+..\output\lv_tlsf.o: C:\APP\Keil4\ARM\ARMCC\bin\..\include\stddef.h
+..\output\lv_tlsf.o: ..\LVGL\src\misc\lv_mem.h
+..\output\lv_tlsf.o: C:\APP\Keil4\ARM\ARMCC\bin\..\include\string.h
+..\output\lv_tlsf.o: ..\LVGL\src\misc\lv_types.h
+..\output\lv_tlsf.o: ..\LVGL\src\misc\lv_log.h
+..\output\lv_tlsf.o: ..\LVGL\src\misc\lv_assert.h
